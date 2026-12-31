@@ -4,28 +4,35 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#18181b">
-    <meta name="description" content="Ratchaphon Lertdamrongwong (Boss), Cornell CS and Math student.">
+    <meta name="description" content="Ratchaphon Lertdamrongwong (Boss), Cornell CS and Math student, GPA 4.00, class of 2028.">
     <title>Boss · Ratchaphon Lertdamrongwong</title>
+    <link rel="canonical" href="https://rlert.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rlert.com/">
+    <meta property="og:title" content="Boss · Ratchaphon Lertdamrongwong">
+    <meta property="og:description" content="Ratchaphon Lertdamrongwong (Boss), Cornell CS and Math student, GPA 4.00, class of 2028.">
+    <meta property="og:image" content="https://rlert.com/assets/avatar.jpg">
     <link rel="icon" href="assets/avatar.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261231f">
+    <link rel="preload" href="assets/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css?v=20261231h">
   </head>
   <body>
-    <div class="banner">
-      <div class="map" role="img" aria-label="Map of Ithaca, New York"></div>
-      <div class="banner-fade"></div>
-      <p class="clock" id="clock" title="Current time in Ithaca">
-        <svg class="clock-icon" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
-          <path d="M12 8v4.2l2.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
-        </svg>
-        <span id="clock-time">--:-- ET</span>
-      </p>
-    </div>
+    <a class="skip-link" href="#content">Skip to content</a>
 
-    <main class="prose">
+    <div class="site" id="site">
+      <div class="banner">
+        <div class="map" role="img" aria-label="Map of Ithaca, New York"></div>
+        <div class="banner-fade"></div>
+        <p class="clock" id="clock" title="Current time in Ithaca">
+          <svg class="clock-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+            <path d="M12 8v4.2l2.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+          <span id="clock-time">--:-- ET</span>
+        </p>
+      </div>
+
+      <main class="prose" id="content">
       <section class="hero" id="profile">
         <div class="hero-top">
           <div>
@@ -33,13 +40,19 @@
             <h1 aria-label="I'm Boss, also known as Ratchaphon">
               I'm <span class="typed-name" id="typed-name">Boss</span><span class="caret" aria-hidden="true"></span>
             </h1>
+            <p class="legal-name">Ratchaphon Lertdamrongwong</p>
+            <p class="hero-meta">Cornell CS and Math · GPA 4.00 · Class of 2028</p>
           </div>
-          <img class="portrait" src="assets/avatar.jpg" alt="Portrait of Ratchaphon Lertdamrongwong">
+          <img class="portrait" src="assets/avatar.jpg" alt="Portrait of Ratchaphon Lertdamrongwong" width="460" height="460">
         </div>
         <p>
-          I'm Ratchaphon Lertdamrongwong, a CS and Math student at Cornell.
           I like building systems that have to work live: pose tracking, search ranking, and GPU communication.
         </p>
+        <div class="hero-links connect">
+          <a href="assets/Ratchaphon_Lertdamrongwong_Resume_2027.pdf">Resume</a>
+          <a href="https://github.com/B0use">GitHub</a>
+          <a href="https://www.linkedin.com/in/rlert">LinkedIn</a>
+        </div>
       </section>
 
       <section id="projects">
@@ -50,64 +63,64 @@
         </p>
 
         <h3>Featured projects</h3>
-        <div class="cards">
+        <div class="cards" id="project-row" tabindex="0" role="region" aria-label="Featured projects. Use left and right arrow keys to scroll.">
           <a class="card card-livedance" href="https://github.com/CornellDataScience/LiveDance">
             <span class="card-kicker">Technical lead · 2025</span>
-            <img class="logo-blur" src="assets/projects/livedance-logo.png?v=20261231e" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/livedance-logo.png?v=20261231e" alt="LiveDance logo">
+            <img class="logo-blur" src="assets/projects/livedance-logo.png?v=20261231h" alt="" width="427" height="480" aria-hidden="true">
+            <img class="logo" src="assets/projects/livedance-logo.png?v=20261231h" alt="LiveDance logo" width="427" height="480">
             <span class="card-copy">
               <strong>LiveDance</strong>
-              <span>A live dance coach that compares your pose to a reference video.</span>
+              <span>A live dance coach tracking 33 landmarks at 60 FPS, with sub-100 ms feedback.</span>
             </span>
           </a>
 
           <a class="card" href="https://github.com/lucas-309/rescuesight">
-            <span class="card-kicker">XR · 2026</span>
-            <img class="logo-blur" src="assets/projects/rescuesight-logo.png?v=20261231g" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/rescuesight-logo.png?v=20261231g" alt="RescueSight logo">
+            <span class="card-kicker">Hackathon · 2026</span>
+            <img class="logo-blur" src="assets/projects/rescuesight-logo.png?v=20261231h" alt="" width="480" height="345" aria-hidden="true">
+            <img class="logo" src="assets/projects/rescuesight-logo.png?v=20261231h" alt="RescueSight logo" width="480" height="345">
             <span class="card-copy">
               <strong>RescueSight</strong>
-              <span>Smart-glasses guidance for hand placement and CPR rhythm.</span>
+              <span>NYC health hackathon hosted by Cornell and Johnson &amp; Johnson. Smart-glasses guidance for hand placement and CPR rhythm.</span>
             </span>
           </a>
 
           <a class="card" href="https://github.com/CornellDataScience/adhd">
-            <span class="card-kicker">CDS research · 2026</span>
-            <img class="logo-blur" src="assets/projects/mamba3-logo.png?v=20261231g" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/mamba3-logo.png?v=20261231g" alt="Mamba-3 RAG logo">
+            <span class="card-kicker">Technical lead · 2026</span>
+            <img class="logo-blur" src="assets/projects/mamba3-logo.png?v=20261231h" alt="" width="512" height="339" aria-hidden="true">
+            <img class="logo" src="assets/projects/mamba3-logo.png?v=20261231h" alt="Mamba-3 RAG logo" width="512" height="339">
             <span class="card-copy">
               <strong>Mamba-3 RAG</strong>
-              <span>A small state-space model answering questions about a codebase.</span>
+              <span>State-space alternative to attention LLMs. Built the embedder and RAG path; brief CodeParrot pretraining improved perplexity.</span>
             </span>
           </a>
 
           <a class="card card-compilar" href="https://github.com/CornellDataScience/compilAR">
             <span class="card-kicker">Compiler · 2026</span>
-            <img class="logo-blur" src="assets/projects/compilar-logo.png?v=20261231d" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/compilar-logo.png?v=20261231d" alt="compilAR logo">
+            <img class="logo-blur" src="assets/projects/compilar-logo.png?v=20261231h" alt="" width="640" height="206" aria-hidden="true">
+            <img class="logo" src="assets/projects/compilar-logo.png?v=20261231h" alt="compilAR logo" width="640" height="206">
             <span class="card-copy">
               <strong>compilAR</strong>
-              <span>Turns a StragglAR schedule into CUDA, MPI, and NCCL code.</span>
+              <span>Translator that matches regex in the emitted StragglAR schedule and writes CUDA ring reduce-scatter code.</span>
             </span>
           </a>
 
           <a class="card" href="https://github.com/lucas-309/millennium-data-quality-25-26">
-            <span class="card-kicker">Quant · 2025–2026</span>
-            <img class="logo-blur" src="assets/projects/crosssignal-logo.png?v=20261231c" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/crosssignal-logo.png?v=20261231c" alt="CrossSignal logo">
+            <span class="card-kicker">Quant · 2026</span>
+            <img class="logo-blur" src="assets/projects/crosssignal-logo.png?v=20261231h" alt="" width="640" height="162" aria-hidden="true">
+            <img class="logo" src="assets/projects/crosssignal-logo.png?v=20261231h" alt="CrossSignal logo" width="640" height="162">
             <span class="card-copy">
               <strong>CrossSignal</strong>
-              <span>S&amp;P 500 signals, a WRDS pipeline, and a backtest engine.</span>
+              <span>WRDS pipeline; S&amp;P 500 reconstruction within 0.08% of SPY; Sharpe 0.8.</span>
             </span>
           </a>
 
           <a class="card card-ocamldoc" href="https://github.com/B0use/OcamlDoc">
             <span class="card-kicker">OCaml · 2025</span>
-            <img class="logo-blur" src="assets/projects/ocamldoc-logo.png?v=20261231d" alt="" aria-hidden="true">
-            <img class="logo" src="assets/projects/ocamldoc-logo.png?v=20261231d" alt="OcamlDoc logo">
+            <img class="logo-blur" src="assets/projects/ocamldoc-logo.png?v=20261231h" alt="" width="464" height="480" aria-hidden="true">
+            <img class="logo" src="assets/projects/ocamldoc-logo.png?v=20261231h" alt="OcamlDoc logo" width="464" height="480">
             <span class="card-copy">
               <strong>OcamlDoc</strong>
-              <span>A Google Docs-style editor with live TCP collaboration.</span>
+              <span>A Google Docs-style editor with live TCP collaboration for 10+ clients.</span>
             </span>
           </a>
         </div>
@@ -119,20 +132,21 @@
         <p>
           I currently serve as president of
           <a href="https://www.cornelldata.science/">Cornell Data Science</a>,
-          leading an 80+ person project team.
+          leading an 80+ person project team across 8 concurrent ML/AI projects.
         </p>
         <p>
           Last summer I interned at
           <a href="https://www.wongnai.com/">LINE MAN Wongnai</a>
           as a data scientist. I trained a ColBERT encoder for restaurant search,
-          shipped it into the production ranking pipeline, cut training time 30%,
-          and halved inference latency from 300 ms to 150 ms.
+          shipped it into the production ranking pipeline, increased order rate by 0.5%,
+          cut training time 30%, and halved inference latency from 300 ms to 150 ms.
         </p>
         <p>
           Before that, I interned at
           <a href="https://www.aberdeeninvestments.com/">Aberdeen Investments</a>
-          as a software engineer. I built an LLM credit-analysis tool and a bond
-          analytics platform covering 10,000+ bonds a day.
+          as a software engineer. I built an LLM credit-analysis tool that halved
+          documentation time, and a bond analytics platform covering 10,000+ bonds a day
+          that cut bond selection time by 30%.
         </p>
         <p>
           I also work as a Student Data Editor for the
@@ -147,16 +161,10 @@
       <section id="skills">
         <h2>Skills</h2>
         <p>The tools I reach for most often.</p>
-        <ul class="skill-icons">
-          <li><img src="https://cdn.simpleicons.org/python/FFD43B" alt=""><span>Python</span></li>
-          <li><img src="https://cdn.simpleicons.org/cplusplus/659AD2" alt=""><span>C++</span></li>
-          <li><img src="https://cdn.simpleicons.org/nvidia/76B900" alt=""><span>CUDA</span></li>
-          <li><img src="https://cdn.simpleicons.org/ocaml/EC6813" alt=""><span>OCaml</span></li>
-          <li><img src="https://cdn.simpleicons.org/typescript/3178C6" alt=""><span>TypeScript</span></li>
-          <li><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt=""><span>PyTorch</span></li>
-          <li><img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt=""><span>OpenCV</span></li>
-          <li><img src="https://cdn.simpleicons.org/react/61DAFB" alt=""><span>React</span></li>
-          <li><img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt=""><span>Kubernetes</span></li>
+        <ul class="skill-stack">
+          <li><strong>Languages</strong> Python, C/C++, CUDA, OCaml, TypeScript, SQL, R, MATLAB, Julia, Stata</li>
+          <li><strong>ML and vision</strong> PyTorch, scikit-learn, OpenCV, MediaPipe</li>
+          <li><strong>Systems</strong> Kubernetes, MPI, NCCL, React, Streamlit</li>
         </ul>
         <p>
           I care about the parts between a model and a user: latency, ranking quality,
@@ -169,14 +177,13 @@
         <p>GitHub and LinkedIn are the fastest way to reach me.</p>
         <div class="connect">
           <a href="https://github.com/B0use">
-            <img src="https://cdn.simpleicons.org/github/ffffff" alt="">
+            <img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="16" height="16">
             @B0use
           </a>
           <a href="https://www.linkedin.com/in/rlert">
-            <img src="https://cdn.simpleicons.org/linkedin/ffffff" alt="">
+            <img src="https://cdn.simpleicons.org/linkedin/ffffff" alt="" width="16" height="16">
             rlert
           </a>
-          <a href="assets/Ratchaphon_Lertdamrongwong_Resume_2027.pdf">Resume</a>
         </div>
       </section>
 
@@ -184,12 +191,17 @@
         Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
         · Boss / Ratchaphon Lertdamrongwong
       </p>
-    </main>
+      </main>
+    </div>
 
     <nav class="dock" aria-label="Section navigation">
       <a href="#profile" data-dock="profile">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-3.33 0-8 1.67-8 5v1h16v-1c0-3.33-4.67-5-8-5Z"/></svg>
         Profile
+      </a>
+      <a href="#projects" data-dock="projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h7v7H4V5Zm9 0h7v7h-7V5ZM4 14h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg>
+        Projects
       </a>
       <a href="#work" data-dock="work">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5h16v2H4zm0 6h16v2H4zm0 6h10v2H4z"/></svg>
@@ -201,6 +213,6 @@
       </a>
     </nav>
 
-    <script src="main.js"></script>
+    <script src="main.js?v=20261231h"></script>
   </body>
 </html>
